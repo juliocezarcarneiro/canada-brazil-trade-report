@@ -3,3 +3,5 @@ numpy
 matplotlib
 reportlab
 Pillow
+openpyxl
+jupyter

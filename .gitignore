@@ -6,3 +6,15 @@ __pycache__/
 *.gsheet
 *.gslides
 .env
+
+# Standard ignores
+Thumbs.db
+.vscode/
+.idea/
+.venv/
+venv/
+.env.*
+!.env.example
+api_keys.py
+config.py
+secrets.json
