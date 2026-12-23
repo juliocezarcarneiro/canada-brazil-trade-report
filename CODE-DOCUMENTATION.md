@@ -24,7 +24,6 @@ canada-brazil-trade-report/
     └── exploratory-analysis.ipynb          # Exploratory data analysis (EDA)
 ├── reports/
 │   └── canada_brazil_trade_report.pdf
-    └── canada_brazil_trade_report_jun_25_2026.pdf
     └── data_validation_report.pdf
 ├── images/                                 # Charts, figures, and README assets
 ├── README.md                               # Project overview
