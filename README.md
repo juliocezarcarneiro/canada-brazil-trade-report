@@ -2,11 +2,11 @@
 
 # Canada and Brazil Trade Opportunities Analysis
 
-**Bilateral trade reached CAD $14.5 billion in 2025, up 16.0% year over year. This executive report, prepared for FCBB, shows where that growth comes from and where the next opportunities are.**
+Bilateral trade reached CAD $14.5 billion in 2025, up 16.0% year over year. This executive report, prepared for FCBB, shows where that growth comes from and where the next opportunities are.
 
-![Python](https://img.shields.io/badge/Python-1F4E79?style=flat-square&logo=python&logoColor=white) ![pandas](https://img.shields.io/badge/pandas-1F4E79?style=flat-square&logo=pandas&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-1F4E79?style=flat-square&logo=python&logoColor=white) ![ReportLab](https://img.shields.io/badge/ReportLab-1F4E79?style=flat-square) ![Forecasting](https://img.shields.io/badge/Forecasting-1F4E79?style=flat-square)
+<sub>Python · pandas · Matplotlib · ReportLab · Forecasting</sub>
 
-**[Download the Executive Trade Report (PDF)](reports/canada_brazil_trade_report.pdf)**
+[Download the Executive Trade Report (PDF)](reports/canada_brazil_trade_report.pdf)
 
 ![Canada and Brazil Trade Outlook](images/canada-brazil-2025-trade-outlook.png)
 
@@ -24,12 +24,12 @@ FCBB, a non-profit that strengthens ties between Canada and Brazil, needed a cle
 
 ## Approach
 
-1. **Source:** Statistics Canada, Canadian International Merchandise Trade Database, January 2024 to December 2025 (exports to and imports from Brazil, by product chapter and province).
-2. **Validate:** missing values, duplicates and consistency checks, published as a separate [data validation report](reports/data_validation_report.pdf).
-3. **Clean and engineer features:** growth rates, trade mix and provincial metrics in pandas.
-4. **Analyze:** trade trends, product performance and provincial concentration, plus a volume-versus-growth quadrant to rank provinces.
-5. **Forecast:** a baseline 2026 scenario with validation metrics.
-6. **Report:** an automated executive PDF built in Python (ReportLab) for FCBB stakeholders.
+1. Source: Statistics Canada, Canadian International Merchandise Trade Database, January 2024 to December 2025 (exports to and imports from Brazil, by product chapter and province).
+2. Validate: missing values, duplicates and consistency checks, published as a separate [data validation report](reports/data_validation_report.pdf).
+3. Clean and engineer features: growth rates, trade mix and provincial metrics in pandas.
+4. Analyze: trade trends, product performance and provincial concentration, plus a volume-versus-growth quadrant to rank provinces.
+5. Forecast: a baseline 2026 scenario with validation metrics.
+6. Report: an automated executive PDF built in Python (ReportLab) for FCBB stakeholders.
 
 ## Key findings
 
@@ -53,13 +53,16 @@ FCBB, a non-profit that strengthens ties between Canada and Brazil, needed a cle
 
 ## Visuals
 
-**Trade expansion summary**
+#### Trade expansion summary
+
 ![Trade Expansion](images/chart_extra_trade_expansion_summary.png)
 
-**Product performance**
+#### Product performance
+
 ![Product Performance](images/chart_q4_product_performance.png)
 
-**Strategic provincial map (volume vs growth)**
+#### Strategic provincial map (volume vs growth)
+
 ![Strategic Provincial Map](images/chart_q7_strategic_provincial_map.png)
 
 <details>
@@ -105,15 +108,15 @@ canada-brazil-trade-report/
 
 ## Attribution
 
-Prepared for **[FCBB](https://fcbb.org/)** as part of an executive trade analytics initiative.
+Prepared for [FCBB](https://fcbb.org/) as part of an executive trade analytics initiative.
 
-**Contributors:** Flavia Batista, Julio Carneiro, Cristiane Giacomazzi
+Contributors: Flavia Batista, Julio Carneiro, Cristiane Giacomazzi
 
-**Data source:** [Statistics Canada, Canadian International Merchandise Trade Database](https://www150.statcan.gc.ca/n1/pub/71-607-x/71-607-x2021004-eng.htm)
+Data source: [Statistics Canada, Canadian International Merchandise Trade Database](https://www150.statcan.gc.ca/n1/pub/71-607-x/71-607-x2021004-eng.htm)
 
 The analysis uses publicly available data and reflects the authors' interpretation of historical trade patterns and forecast results.
 
 ## Contact
 
-**Julio Carneiro** · Data Analyst · Toronto, ON
+Julio Carneiro · Data Analyst · Toronto, ON
 [LinkedIn](https://www.linkedin.com/in/juliocezarcarneiro/) · [Portfolio](https://github.com/juliocezarcarneiro) · [Email](mailto:juliocezarcarneiro@outlook.com)
