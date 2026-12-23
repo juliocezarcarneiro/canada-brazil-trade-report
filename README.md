@@ -1,6 +1,6 @@
-![Canada–Brazil Trade Opportunities Analysis](assets/banner.svg)
+![Canada and Brazil Trade Opportunities Analysis](assets/banner.svg)
 
-# Canada–Brazil Trade Opportunities Analysis
+# Canada and Brazil Trade Opportunities Analysis
 
 **Bilateral trade reached CAD $14.5 billion in 2025, up 16.0% year over year. This executive report, prepared for FCBB, shows where that growth comes from and where the next opportunities are.**
 
@@ -8,13 +8,13 @@
 
 **[Download the Executive Trade Report (PDF)](reports/canada_brazil_trade_report.pdf)**
 
-![Canada–Brazil Trade Outlook](images/canada-brazil-2025-trade-outlook.png)
+![Canada and Brazil Trade Outlook](images/canada-brazil-2025-trade-outlook.png)
 
 ---
 
 ## Business problem
 
-FCBB, a non-profit that strengthens Canada–Brazil relationships, needed a clear, data-backed view of bilateral trade to guide its business and community initiatives:
+FCBB, a non-profit that strengthens ties between Canada and Brazil, needed a clear, data-backed view of bilateral trade to guide its business and community initiatives:
 
 - How has trade volume evolved, and what is driving growth?
 - How balanced is the trade relationship?
@@ -39,7 +39,7 @@ FCBB, a non-profit that strengthens Canada–Brazil relationships, needed a clea
 | Year-over-year growth | +16.0% | Trade is expanding quickly |
 | Trade balance | Net importer | Canada buys more from Brazil than it sells |
 | Fastest-growing categories | Cocoa +212%, Lac/gums/resins +171%, Other base metals +170% | Growth is concentrated in a few chapters |
-| Largest declines | Live animals −83%, Iron and steel −62%, Man-made staple fibres −58% | Some traditional segments are contracting |
+| Largest declines | Live animals down 83%, iron and steel down 62%, man-made staple fibres down 58% | Some traditional segments are contracting |
 | Leading province | Ontario | Strongest mix of scale and momentum, but a concentration risk |
 
 ### Recommendations

@@ -1,11 +1,11 @@
 # Code Documentation
-## Canada–Brazil Trade Opportunities Analysis
+## Canada and Brazil Trade Opportunities Analysis
 
 ---
 
 # 1. Purpose
 
-This project analyzes Canada–Brazil merchandise trade performance using Python, Statistics Canada trade data, data validation, exploratory analysis, visualization, forecasting, and executive reporting.
+This project analyzes Canada and Brazil merchandise trade performance using Python, Statistics Canada trade data, data validation, exploratory analysis, visualization, forecasting, and executive reporting.
 
 The objective is to transform raw trade data into business intelligence that supports strategic decision-making and identifies trade opportunities between Canada and Brazil.
 
@@ -34,12 +34,12 @@ canada-brazil-trade-report/
 
 ### Repository Overview
 
-- **data/** – Contains the raw and processed datasets used throughout the project.
-- **notebooks/** – Jupyter notebooks for data validation, exploratory analysis, forecasting, visualization, and automated PDF report generation.
-- **reports/** – Generated executive reports and data validation reports.
-- **images/** – Figures, charts, and visual assets used in the reports and README.
-- **CODE-DOCUMENTATION.md** – Technical documentation describing the project architecture, workflow, and implementation.
-- **requirements.txt** – Python packages required to reproduce the analysis.
+- **data/**: Contains the raw and processed datasets used throughout the project.
+- **notebooks/**: Jupyter notebooks for data validation, exploratory analysis, forecasting, visualization, and automated PDF report generation.
+- **reports/**: Generated executive reports and data validation reports.
+- **images/**: Figures, charts, and visual assets used in the reports and README.
+- **CODE-DOCUMENTATION.md**: Technical documentation describing the project architecture, workflow, and implementation.
+- **requirements.txt**: Python packages required to reproduce the analysis.
 
 ---
 
