@@ -1,5 +1,3 @@
-![Canada and Brazil Trade Opportunities Analysis](assets/banner.svg)
-
 # Canada and Brazil Trade Opportunities Analysis
 
 Bilateral trade reached CAD $14.5 billion in 2025, up 16.0% year over year. This executive report, prepared for FCBB, shows where that growth comes from and where the next opportunities are.
